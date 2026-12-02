@@ -1,0 +1,43 @@
+/* The look 4.1.1. Generated; do not edit. */
+
+/* The mark: the brand's word in its domain's main face, in ink. Load it
+   after cassius66.css, and mark.js for the animation.
+
+   <a class="mark" href="/" aria-label="Pi"><span aria-hidden="true">P</span><span aria-hidden="true">i</span></a>
+
+   One span per letter. --mark-size sets its size; it is 56px unless a page
+   says otherwise. A lockup sets the brand's mark picture beside the word:
+
+   <a class="lockup" href="/" aria-label="Pi"><img src="marks/pi-48.svg" alt="" width="48" height="48"><span class="mark" aria-hidden="true"><span>P</span><span>i</span></span></a>
+
+   The animation is fonts plus colours plus randomness (the brand of
+   2026-10-28): mark.js gives one letter at a time another face of the set's
+   animation, data-face, and a tone, data-tone, ink or red. Without scripts,
+   or for anyone who asks for less motion, the word rests in the main face
+   and in ink.
+
+   The drawn word, the moving word drawn as outlines for a face never served
+   as a font, is set inline in the page, never as an <img>, so this file and
+   mark.js reach it. Each letter is a <g> holding one <path> per face;
+   mark.js changes the <g>'s data-face and data-tone, and the rules below
+   show the matching path, a hard cut, and color it. The svg's own width and height are its
+   box, drawn to hold every frame, so nothing beside it moves. */
+.mark { display: inline-flex; align-items: baseline; color: var(--ink); text-decoration: none; white-space: nowrap; font: var(--w-mark) var(--mark-size, 56px)/1 var(--f-mark); }
+.mark:visited { color: var(--ink); }
+.mark > span { display: inline-block; }
+.mark > [data-face="1"] { font-family: var(--f-anim-1); }
+.mark > [data-face="2"] { font-family: var(--f-anim-2); }
+.mark > [data-face="3"] { font-family: var(--f-anim-3); }
+.mark > [data-tone="red"] { color: var(--mark); }
+.lockup { display: inline-flex; align-items: center; gap: var(--s-2); text-decoration: none; }
+.lockup > img { flex: none; image-rendering: pixelated; }
+.moving-word { fill: var(--ink); vertical-align: baseline; }
+.moving-word > [data-face="1"] > path, .moving-word > [data-face="2"] > path, .moving-word > [data-face="3"] > path { display: none; }
+.moving-word > [data-face="1"] > [data-face="1"], .moving-word > [data-face="2"] > [data-face="2"], .moving-word > [data-face="3"] > [data-face="3"] { display: inline; }
+.moving-word > [data-tone="red"] { fill: var(--mark); }
+@media (prefers-reduced-motion: reduce) {
+  .mark > span { font-family: inherit !important; color: inherit !important; }
+  .moving-word path { display: none !important; }
+  .moving-word path[data-face="0"] { display: inline !important; }
+  .moving-word > g { fill: inherit !important; }
+}

@@ -1,0 +1,47 @@
+/* cassius66.com's layout. The colors, faces, sizes, space and base text are
+   the look's (look/cassius66.css, light only); this file only places them.
+   Every size, space and length is one of the look's custom properties. */
+
+.container {
+  max-width: calc(var(--measure) + 2 * var(--s-3));
+  padding: var(--s-5) var(--s-3) var(--s-6);
+}
+
+nav {
+  margin: 0 0 var(--s-5);
+}
+
+/* Titles in the text face, as every heading (look decision 0022). */
+h1 {
+  font-family: var(--f-main);
+  font-weight: var(--w-mark);
+  font-size: var(--t-title);
+  line-height: var(--l-title);
+  margin: 0 0 var(--s-3);
+}
+
+/* On a phone the look steps the title down to the section headings' size,
+   so the title stays at its desktop size there: the look's display step,
+   which on a phone is the desktop title's size and leading. 720px is where
+   the look's phone starts. Belongs in the look's phone title step (2.0.1);
+   then this rule goes. To revert, delete it. */
+@media (max-width: 720px) {
+  h1 {
+    font-size: var(--t-display);
+    line-height: var(--l-display);
+  }
+}
+
+/* A printed URL starts on the line it follows and breaks where that line
+   ends, so it leaves no short line before it. Without this it moves whole
+   to the next line before it ever breaks. A link whose text is a code hash
+   keeps its code, and so its own breaking. */
+main a[href^="http"]:not(:has(code)) {
+  word-break: break-all;
+}
+
+main img {
+  width: var(--picture);
+  max-width: 100%;
+  margin: 0 0 var(--s-2);
+}

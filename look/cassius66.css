@@ -1,0 +1,104 @@
+/* The look 4.1.1. Generated; do not edit. */
+
+/* Text and titles Libertinus Serif, the mark Hammerhead, codes Libertinus Mono, signs Libertinus Math. */
+
+/* One theme, with no dark half: the page's colors whatever the device asks. */
+:root {
+  color-scheme: light;
+  --ground: #e4e7ee;
+  --paper: #e4e7ee;
+  --raised: #e4e7ee;
+  --ink: #16181e;
+  --muted: #444a58;
+  --rule: #9da5b5;
+  --link: #1c43a6;
+  --visited: #632a94;
+  --mark: #b53434;
+  --panel: #16181e;
+  --panel-ink: #9da5b5;
+  --panel-muted: #9da5b5;
+  --panel-link: #9da5b5;
+  --panel-mark: #b53434;
+  --f-main: "Cassius66 Text", "Cassius66 Signs", Georgia, serif;
+  --f-mark: "Cassius66 Mark", "Cassius66 Text", "Cassius66 Signs", Georgia, serif;
+  --f-psych: "Cassius66 Echo Psych", var(--f-mark);
+  --f-wood: "Cassius66 Echo Wood", var(--f-mark);
+  --f-mono: "Cassius66 Code", "Cassius66 Signs", ui-monospace, monospace;
+  --w-text: 400; --w-strong: 600; --w-mark: 400;
+  --t-small: 14px; --l-small: 21px;
+  --t-body: 18px; --l-body: 28px;
+  --t-head: 24px; --l-head: 28px;
+  --t-title: 32px; --l-title: 42px;
+  --t-display: 40px; --l-display: 49px;
+  --t-poster: 56px; --l-poster: 63px;
+  --t-vertical: 72px; --l-vertical: 77px;
+  --t-hero: 144px; --l-hero: 154px;
+  --t-display-held: 40px; --l-display-held: 49px;
+  --s-1: 7px; --s-2: 14px; --s-3: 21px; --s-4: 28px; --s-5: 42px; --s-6: 56px; --s-7: 84px; --s-8: 112px;
+  --measure: 476px; --picture: 200px;
+  --rule-hair: 1px; --rule-firm: 2px; --heavy: 6px;
+  --r-enclosure: 6px; --r-round: 50%;
+  --mark-faces: 3; --f-anim-1: var(--f-psych); --f-anim-2: var(--f-wood);
+  --mark-wait-min: 180ms; --mark-wait-max: 700ms; --mark-ink: 0.7;
+}
+
+@media (max-width: 720px) {
+  :root { --t-title: 24px; --l-title: 28px; --t-display: 32px; --l-display: 42px; --t-poster: 40px; --l-poster: 49px; --t-vertical: 40px; --l-vertical: 49px; --t-hero: 72px; --l-hero: 77px; --heavy: 4px; }
+}
+
+/* Faces: each a subset beside this file, with its licence. The echoes are
+   for the mark's movement only, each cut to the letters of its words. */
+@font-face { font-family: "Cassius66 Text"; src: url("fonts/libertinus-serif.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Cassius66 Text"; src: url("fonts/libertinus-serif-italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: "Cassius66 Text"; src: url("fonts/libertinus-serif-bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Cassius66 Text"; src: url("fonts/libertinus-serif-bolditalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
+@font-face { font-family: "Cassius66 Text"; src: url("fonts/libertinus-serif-greek.woff2") format("woff2"); font-weight: 400; font-style: normal; unicode-range: U+370-3BF, U+3C1-3FF, U+1F00-1FFF; font-display: swap; }
+@font-face { font-family: "Cassius66 Text"; src: url("fonts/libertinus-serif-cyrillic.woff2") format("woff2"); font-weight: 400; font-style: normal; unicode-range: U+400-4FF; font-display: swap; }
+@font-face { font-family: "Cassius66 Text"; src: url("fonts/libertinus-serif-hebrew.woff2") format("woff2"); font-weight: 400; font-style: normal; unicode-range: U+590-5FF, U+FB1D-FB4F; font-display: swap; }
+@font-face { font-family: "Cassius66 Text"; src: url("fonts/libertinus-serif-italic-greek.woff2") format("woff2"); font-weight: 400; font-style: italic; unicode-range: U+370-3BF, U+3C1-3FF, U+1F00-1FFF; font-display: swap; }
+@font-face { font-family: "Cassius66 Text"; src: url("fonts/libertinus-serif-italic-cyrillic.woff2") format("woff2"); font-weight: 400; font-style: italic; unicode-range: U+400-4FF; font-display: swap; }
+@font-face { font-family: "Cassius66 Text"; src: url("fonts/libertinus-serif-italic-hebrew.woff2") format("woff2"); font-weight: 400; font-style: italic; unicode-range: U+590-5FF, U+FB1D-FB4F; font-display: swap; }
+@font-face { font-family: "Cassius66 Text"; src: url("fonts/libertinus-serif-bold-greek.woff2") format("woff2"); font-weight: 700; font-style: normal; unicode-range: U+370-3BF, U+3C1-3FF, U+1F00-1FFF; font-display: swap; }
+@font-face { font-family: "Cassius66 Text"; src: url("fonts/libertinus-serif-bold-cyrillic.woff2") format("woff2"); font-weight: 700; font-style: normal; unicode-range: U+400-4FF; font-display: swap; }
+@font-face { font-family: "Cassius66 Text"; src: url("fonts/libertinus-serif-bold-hebrew.woff2") format("woff2"); font-weight: 700; font-style: normal; unicode-range: U+590-5FF, U+FB1D-FB4F; font-display: swap; }
+@font-face { font-family: "Cassius66 Text"; src: url("fonts/libertinus-serif-bolditalic-greek.woff2") format("woff2"); font-weight: 700; font-style: italic; unicode-range: U+370-3BF, U+3C1-3FF, U+1F00-1FFF; font-display: swap; }
+@font-face { font-family: "Cassius66 Text"; src: url("fonts/libertinus-serif-bolditalic-cyrillic.woff2") format("woff2"); font-weight: 700; font-style: italic; unicode-range: U+400-4FF; font-display: swap; }
+@font-face { font-family: "Cassius66 Text"; src: url("fonts/libertinus-serif-bolditalic-hebrew.woff2") format("woff2"); font-weight: 700; font-style: italic; unicode-range: U+590-5FF, U+FB1D-FB4F; font-display: swap; }
+@font-face { font-family: "Cassius66 Echo Psych"; src: url("fonts/boecklins-mark.woff2") format("woff2"); font-display: swap; size-adjust: 91%; }
+@font-face { font-family: "Cassius66 Echo Wood"; src: url("fonts/sancreek-mark.woff2") format("woff2"); font-display: swap; size-adjust: 77.8%; }
+@font-face { font-family: "Cassius66 Code"; src: url("fonts/libertinus-mono.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Cassius66 Signs"; src: url("fonts/libertinus-math.woff2") format("woff2"); font-weight: 400; unicode-range: U+3A3, U+3C4, U+2016, U+2192, U+21A6, U+21D2, U+2200, U+2203, U+2208-2209, U+2227-2228, U+222A, U+2260-2261, U+2264-2265, U+2286, U+22C3; font-display: swap; }
+
+/* Base text: what every site shares. No layout. */
+
+:root { font-synthesis: none; }
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; background: var(--ground); }
+body {
+  margin: 0; background: var(--ground); color: var(--ink);
+  font: var(--w-text) var(--t-body)/var(--l-body) var(--f-main);
+  font-kerning: normal; font-variant-numeric: oldstyle-nums proportional-nums;
+  overflow-wrap: break-word;
+}
+img, video { display: block; max-width: 100%; height: auto; }
+p, ul, ol, dl, pre, table, form, details, blockquote { margin: 0 0 var(--s-2); }
+p { text-wrap: pretty; }
+ul, ol { padding-left: var(--s-4); }
+li { margin: 0 0 var(--s-1); }
+h1, h2, h3, h4 { margin: 0; font-weight: var(--w-strong); text-wrap: balance; hyphens: manual; }
+b, strong { font-weight: var(--w-strong); }
+/* Links are underlined, in main on paper and tint on ink; visited the same. */
+a { color: var(--link); text-decoration: underline 1px; text-underline-offset: 3px; }
+a:visited { color: var(--visited); }
+a:hover { text-decoration-thickness: 2px; }
+:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; }
+::selection { background: var(--link); color: var(--paper); }
+code, kbd, samp, pre, .hash { font-family: var(--f-mono); font-size: var(--t-small); line-height: var(--l-small); font-variant-ligatures: none; }
+code { overflow-wrap: anywhere; }
+pre { background: none; border: 0; padding: 0 0 0 var(--s-4); overflow-x: auto; white-space: pre-wrap; overflow-wrap: anywhere; max-width: 100%; }
+/* No rules between sections: a break is space. */
+hr { border: 0; margin: var(--s-5) 0; }
+.num, td, time { font-variant-numeric: lining-nums tabular-nums; }
+
+/* Codes in this set's face: Libertinus Mono. */
+code, kbd, samp, pre, .hash { font-variant-numeric: slashed-zero; }

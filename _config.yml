@@ -1,12 +1,18 @@
 title: cassius66
-description: Personal website
+description: cassius66.com
 url: "https://cassius66.com"
 markdown: kramdown
-port: 4001
-livereload: true
-livereload_port: 35730
+# A post answers at /posts/ and its slug, so every old post address keeps
+# working: 2025-12-12-fuzz.md at /posts/fuzz/. Since the pattern ends in a
+# slash, every page answers at its name and a slash, links.md at /links/.
+permalink: /posts/:title/
+# No theme: every page uses _layouts/default.html, so the default theme
+# GitHub Pages would add serves nothing.
+theme: null
 
+# Kept in the repo, never served: the repo's own files and the fonts'
+# record.
 exclude:
-  - .archive-old-site/
   - README.md
   - LICENSE
+  - look/fonts/FONTS.txt

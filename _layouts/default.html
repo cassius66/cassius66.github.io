@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% if page.title and page.title != site.title %}{{ page.title }} | {{ site.title }}{% else %}{{ site.title }}{% endif %}</title>
+    <link rel="icon" type="image/png" href="/assets/images/favicon.png">
+    <link rel="stylesheet" href="/look/cassius66.css">
+    <link rel="stylesheet" href="/css/styles.css">
+    {%- comment -%}
+    The home title is the look's moving word (look/moving-cassius66.svg,
+    set inline by index.md); the look's mark.css shows its frames and
+    mark.js moves it. Only the home page holds it.
+    {%- endcomment -%}
+    {%- if page.url == "/" %}
+    <link rel="stylesheet" href="/look/mark.css">
+    <script src="/look/mark.js" defer></script>
+    {%- endif %}
+</head>
+<body>
+    <div class="container">
+        <header>
+            <nav>
+                <a href="/">home</a> |
+                <a href="/links/">links</a> |
+                <a href="/posts/">posts</a>
+            </nav>
+        </header>
+
+        <main>
+            {%- comment -%}
+            A post's date comes right after its title, so the title keeps
+            twice the space above it as below it. A post with no title in its
+            text gets the date first.
+            {%- endcomment -%}
+            {%- assign body = content -%}
+            {%- if page.date -%}
+            {%- capture date_line -%}<p><strong>{{ page.date | date: "%Y-%m-%d" }}</strong></p>{%- endcapture -%}
+            {%- if content contains "</h1>" -%}
+            {%- capture title_and_date -%}</h1>
+{{ date_line }}{%- endcapture -%}
+            {%- assign body = content | replace_first: "</h1>", title_and_date -%}
+            {%- else -%}
+            {%- assign body = date_line | append: content -%}
+            {%- endif -%}
+            {%- endif %}
+            {{ body }}
+        </main>
+    </div>
+</body>
+</html>

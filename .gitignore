@@ -2,3 +2,10 @@ _site/
 .jekyll-cache/
 .sass-cache/
 .DS_Store
+# Editors' own files, never part of cassius66.com: the repo is public.
+.obsidian/
+.vscode/
+.idea/
+*.swp
+*~
+.env
