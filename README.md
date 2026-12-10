@@ -19,14 +19,12 @@ A local preview runs the image GitHub Pages builds with,
 token the image cannot look up the base URL, so the copy's `_config.yml`
 takes `baseurl: ""`, the value GitHub gives a custom domain.
 
-A post is a file in `_posts/` named `YYYY-MM-DD-slug.md`, its slug its title
-in snake case, with front matter carrying `layout: default`, `title:` and
-`date:`. It is served at `/posts/slug/`. `posts.md` lists every post, the
-newest first by date and time, so a new post needs no other change. The layout
-prints the date under the title. Links go only to sources
-outside. `_drafts/post_template.md`, never built, shows how a
-post is written and how each piece looks. Before a post is pushed, Harper
-checks its English: `harper-cli lint _posts/<post>.md`.
+A post is a file in `_posts/` named `YYYY-MM-DD-slug.md`: the day it goes
+live, then its title in snake case. It is served at `/posts/slug/`, without
+the date. `posts.md` lists every post, the newest first, so a new post needs no
+other change. `_drafts/post_template.md`, never built, holds the few rules and
+shows how each piece looks. Before a post is pushed, Harper checks its English:
+`harper-cli lint _posts/<post>.md`.
 
 ## Structure
 

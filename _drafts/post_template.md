@@ -6,35 +6,29 @@ date: 2026-12-31 12:00:00 +0000
 
 # The Title In Title Case
 
-This file shows how to write a post on cassius66.com, and how each piece looks.
-It sits in `_drafts/`, which GitHub Pages never builds. To publish a post, copy
-this file into `_posts/` as `YYYY-MM-DD-the_title_in_title_case.md`, set the
-date to the day it goes live or earlier (a later date stays hidden), replace
-this text, and run Harper on it before you push:
-
-```sh
-harper-cli lint _posts/YYYY-MM-DD-the_title_in_title_case.md
-```
+How to write a post on cassius66.com, and how each piece looks. This file sits
+in `_drafts/`, which GitHub Pages never builds.
 
 ## The Rules
 
-- The slug in the filename is the title in snake case; the post answers at
-  `/posts/the_title_in_title_case/`.
-- The front matter holds `layout: default`, `title:` and `date:`, nothing more.
-- The first line is `#` and the title, the same words as `title:`. The layout
-  prints the date under it.
-- Headings are `##` and `###`, in Title Case.
-- Plain Markdown: no styles, no scripts, no pictures.
-- Name another post in words, without a link. Link only to sources outside,
-  and list them under References.
+1. Copy this file to `_posts/YYYY-MM-DD-the_title_in_title_case.md`: the day
+   it goes live, then the title in snake case. It answers at
+   `/posts/the_title_in_title_case/`; the date is not in the address. A date
+   later than the push stays hidden.
+2. Front matter: `layout: default`, `title:` and `date:`. The first line is `#`
+   and the same title. Headings are `##` and `###`, in Title Case.
+3. Cite a source in the text as [Author Year], and list it under References,
+   by author, as Author, A. (Year). *Title*. Where it was published. Link.
+4. No links to other posts, no pictures, no styles, no scripts.
+5. Before you push, run Harper:
+   `harper-cli lint _posts/YYYY-MM-DD-the_title_in_title_case.md`.
 
 ## Each Piece
 
 ### Text
 
 A paragraph is plain text. *Emphasis* is one star on each side, **strong** is
-two. A source outside is cited in the text as (Author, year) and linked under
-References.
+two. A source is cited like this [Author 2026].
 
 > A quotation is a line that starts with `>`.
 
@@ -69,4 +63,4 @@ it, links it to its note at the bottom of the post, and links the note back.
 
 ## References
 
-Author, A. (2026). *Title of the work*. <https://example.org/>
+Author, A. (2026). *Title of the work*. Where it was published. <https://example.org/>
