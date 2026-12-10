@@ -2,6 +2,10 @@
 html { background: #eee; }
 body { max-width: 40em; margin: 0 auto; padding: 1rem; font-family: system-ui, sans-serif; line-height: 1.5; }
 img { max-width: 200px; height: auto; border: 2px solid #000; }
-pre { white-space: pre-wrap; }
+code, pre { font-family: monospace, monospace; }
+pre { white-space: pre-wrap; background: #fff; padding: 0.75em; }
+blockquote { margin-left: 0; padding-left: 1em; border-left: 3px solid #999; }
 table { display: block; overflow-x: auto; }
+th, td { text-align: left; padding: 0.25em 1em 0.25em 0; }
+.footnotes { margin-top: 2em; border-top: 1px solid #999; }
 h1 button { all: unset; cursor: pointer; }
