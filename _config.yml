@@ -10,9 +10,7 @@ permalink: /posts/:title/
 # GitHub Pages would add serves nothing.
 theme: null
 
-# Kept in the repo, never served: the repo's own files and the fonts'
-# record.
+# Kept in the repo, never served.
 exclude:
   - README.md
   - LICENSE
-  - look/fonts/FONTS.txt

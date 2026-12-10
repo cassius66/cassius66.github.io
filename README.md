@@ -5,8 +5,9 @@ GitHub Pages.
 
 ## Why
 
-cassius66.com is a home page, a page of links out, and posts. Every post is
-a pointer: its title, one line, and a link to the thing's own home.
+cassius66.com is a home page, a page of links out, and posts. Fuzz, a
+permissionless patronage protocol, is published here as posts, with its test
+vectors beside the text.
 
 ## Setup
 
@@ -18,12 +19,13 @@ A local preview runs the image GitHub Pages builds with,
 token the image cannot look up the base URL, so the copy's `_config.yml`
 takes `baseurl: ""`, the value GitHub gives a custom domain.
 
-A post is a file in `_posts/` named `YYYY-MM-DD-slug.md`, with front matter
-carrying `layout: default`, `title:` and `date:`, and nothing else. It is
-served at `/posts/slug/`. Its text is `# ` and its title, at most the first
-sentence of the page it points to, word for word, and a line saying where it
-moved, linked. `posts.md` lists every post, the newest first by date, so a new
-post needs no other change. The layout prints the date under the title.
+A post is a file in `_posts/` named `YYYY-MM-DD-slug.md`, its slug its title
+in snake case, with front matter carrying `layout: default`, `title:` and
+`date:`. It is served at `/posts/slug/`. `posts.md` lists every post, the
+newest first by date and time, so a new post needs no other change. The layout
+prints the date under the title. Links go only to sources
+outside. `_drafts/post_template.md`, never built, shows how a
+post is written.
 
 ## Structure
 
@@ -31,22 +33,23 @@ post needs no other change. The layout prints the date under the title.
 _config.yml               configuration, what is never served
 CNAME                     cassius66.com
 _layouts/default.html     the one layout
-_posts/                   the posts, YYYY-MM-DD-slug.md
+_includes/                the moving word and the Fuzz text's loop figure
+_posts/                   the posts, YYYY-MM-DD-slug.md, the Fuzz text among them
+_drafts/                  post_template.md, how a post is written, never built
 index.md                  home, its title the moving word
 links.md                  links out
 posts.md                  every post, the newest first
 404.md                    the page GitHub Pages serves for an unknown address
-look/                     the look: its stylesheet, animation and fonts, never edited here
-css/styles.css            the layout, from the look's values
+css/styles.css            the one stylesheet
+assets/moving-word.js     moves the word on home; a press stops and starts it
 assets/images/            the home page's picture and the favicon
 ```
 
 ## Stack
 
-Jekyll on GitHub Pages, with no theme. Two stylesheets: the look's
-`look/cassius66.css`, and `css/styles.css`, the layout on
-top of it. The home page alone adds the look's `look/mark.css` and
-`look/mark.js`, which move its title.
+Jekyll on GitHub Pages, with no theme and no font files: the reader's own
+fonts and one stylesheet, `css/styles.css`. Home alone loads a script,
+`assets/moving-word.js`. No page loads anything from elsewhere.
 
 ## License
 
