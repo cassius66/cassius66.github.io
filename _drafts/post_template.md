@@ -17,7 +17,7 @@ in `_drafts/`, which GitHub Pages never builds.
    later than the push stays hidden.
 2. Front matter: `layout: default`, `title:` and `date:`. The first line is `#`
    and the same title. Headings are `##` and `###`, in Title Case.
-3. Cite a source in the text as [Author Year], and list it under References,
+3. Cite a source in the text as (Author, Year), and list it under References,
    by author, as Author, A. (Year). *Title*. Where it was published. Link.
 4. No links to other posts, no pictures, no styles, no scripts.
 5. Before you push, run Harper:
@@ -28,7 +28,7 @@ in `_drafts/`, which GitHub Pages never builds.
 ### Text
 
 A paragraph is plain text. *Emphasis* is one star on each side, **strong** is
-two. A source is cited like this [Author 2026].
+two. A source is cited like this (Author, 2026).
 
 > A quotation is a line that starts with `>`.
 
