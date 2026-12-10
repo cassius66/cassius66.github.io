@@ -25,7 +25,8 @@ in snake case, with front matter carrying `layout: default`, `title:` and
 newest first by date and time, so a new post needs no other change. The layout
 prints the date under the title. Links go only to sources
 outside. `_drafts/post_template.md`, never built, shows how a
-post is written.
+post is written and how each piece looks. Before a post is pushed, Harper
+checks its English: `harper-cli lint _posts/<post>.md`.
 
 ## Structure
 
