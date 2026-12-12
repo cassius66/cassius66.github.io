@@ -17,6 +17,7 @@ Every revision to the Fuzz text is logged here: the main text, [Fuzz](../fuzz/),
 - [`97e665f`](https://github.com/cassius66/cassius66.github.io/commit/97e665f): 2026-05-07, Mark II
 - [`eddeca5`](https://github.com/cassius66/cassius66.github.io/commit/eddeca5): 2026-12-10, Mark III
 - [`d0615c1`](https://github.com/cassius66/cassius66.github.io/commit/d0615c1): 2026-12-10
+- [`444b78b`](https://github.com/cassius66/cassius66.github.io/commit/444b78b): 2026-12-12, Fuzz 3.0.0 (Mark III), adopted; test-vectors.json SHA-256 `650e813083ccf67b673ec7da9a84273df1bd29cb870a3e73e1e8ba74f8cb5b21`
 
 ## Each Mark
 
