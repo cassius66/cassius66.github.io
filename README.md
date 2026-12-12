@@ -35,6 +35,7 @@ _layouts/default.html     the one layout
 _includes/                the moving word and the Fuzz text's loop figure
 _posts/                   the posts, YYYY-MM-DD-slug.md, the Fuzz text among them
 _drafts/                  post_template.md, how a post is written, never built
+posts/fuzz/               the Fuzz text's test vectors, test-vectors.md and test-vectors.json, served as files
 index.md                  home, its title the moving word
 links.md                  links out
 posts.md                  every post, the newest first

@@ -19,7 +19,16 @@ in `_drafts/`, which GitHub Pages never builds.
    and the same title. Headings are `##` and `###`, in Title Case.
 3. Cite a source in the text as (Author, Year), and list it under References,
    by author, as Author, A. (Year). *Title*. Where it was published. Link.
-4. No links to other posts, no pictures, no styles, no scripts.
+   Fuzz's technical text and Marks Of Fuzz cite as specifications do instead:
+   a work by its name, such as NIP-01 or BIP-322, listed under References with
+   the commit read, normative and informative works apart.
+4. Links are few, and each is necessary: it takes the reader to another page
+   they need to read or check this one. Never a link within the same page;
+   headings are enough, and footnotes, which Jekyll links, are the exception.
+   A page links another page once, where it first needs it. A link goes to a
+   page, never to a heading inside it; a citation names the entry in words,
+   such as Fuzz Publishing, Withdrawal. A source outside the site is linked
+   once. No pictures, no styles, no scripts.
 5. Before you push, run Harper:
    `harper-cli lint _posts/YYYY-MM-DD-the_title_in_title_case.md`.
 
