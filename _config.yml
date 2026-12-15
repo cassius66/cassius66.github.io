@@ -1,5 +1,5 @@
 title: cassius66
-description: cassius66.com
+description: "cassius66's personal site; not necessarily with much personal on it."
 url: "https://cassius66.com"
 markdown: kramdown
 # A post answers at /posts/ and its slug, so every old post address keeps
@@ -9,6 +9,15 @@ permalink: /posts/:title/
 # No theme: every page uses _layouts/default.html, so the default theme
 # GitHub Pages would add serves nothing.
 theme: null
+# Only a file with front matter becomes a page: without this, GitHub Pages also
+# builds posts/fuzz/test-vectors.md into a page whose relative links break.
+require_front_matter: true
+# A sitemap and robots.txt for search engines, a feed for readers, and the
+# head tags for search results and link previews.
+plugins:
+  - jekyll-sitemap
+  - jekyll-feed
+  - jekyll-seo-tag
 
 # Kept in the repo, never served.
 exclude:
