@@ -1,11 +1,11 @@
-/* cassius66.com: browser defaults, plus only what a phone needs to read */
-html { background: #eee; }
-body { max-width: 40em; margin: 0 auto; padding: 1rem; font-family: system-ui, sans-serif; line-height: 1.5; }
-img { max-width: 200px; height: auto; border: 2px solid #000; }
+/* cassius66.com: browser defaults, plus only what a phone needs to read. Its one
+   colour, in assets/moving-word.svg, is red #ee0000, the browser's own red. */
+body { max-width: 40em; margin: 0 auto; padding: 1rem; font-family: system-ui, sans-serif; line-height: 1.5; overflow-wrap: break-word; }
+img { max-width: 200px; height: auto; border: 2px solid; }
+h1 img { max-width: none; border: 0; }
 code, pre { font-family: monospace, monospace; }
-pre { white-space: pre-wrap; background: #fff; padding: 0.75em; }
-blockquote { margin-left: 0; padding-left: 1em; border-left: 3px solid #999; }
+pre { white-space: pre-wrap; padding: 0.75em; border: 1px solid; }
+blockquote { margin-left: 0; padding-left: 1em; border-left: 3px solid; }
 table { display: block; overflow-x: auto; }
 th, td { text-align: left; padding: 0.25em 1em 0.25em 0; }
-.footnotes { margin-top: 2em; border-top: 1px solid #999; }
-h1 button { all: unset; cursor: pointer; }
+.footnotes { margin-top: 2em; border-top: 1px solid; }

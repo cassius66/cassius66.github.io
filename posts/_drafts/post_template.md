@@ -7,11 +7,11 @@ date: 2026-12-31 12:00:00 +0000
 # The Title In Title Case
 
 How to write a post on cassius66.com, and how each piece looks. This file sits
-in `_drafts/`, which GitHub Pages never builds.
+in `posts/_drafts/`, which GitHub Pages never builds.
 
 ## The Rules
 
-1. Copy this file to `_posts/YYYY-MM-DD-the_title_in_title_case.md`: the day
+1. Copy this file to `posts/_posts/YYYY-MM-DD-the_title_in_title_case.md`: the day
    it goes live, then the title in snake case. It answers at
    `/posts/the_title_in_title_case/`; the date is not in the address. A date
    later than the push stays hidden.
@@ -30,7 +30,7 @@ in `_drafts/`, which GitHub Pages never builds.
    such as Fuzz Publishing, Withdrawal. A source outside the site is linked
    once. No pictures, no styles, no scripts.
 5. Before you push, run Harper:
-   `harper-cli lint _posts/YYYY-MM-DD-the_title_in_title_case.md`.
+   `harper-cli lint posts/_posts/YYYY-MM-DD-the_title_in_title_case.md`.
 
 ## Each Piece
 

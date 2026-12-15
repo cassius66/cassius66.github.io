@@ -3,16 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>{% if page.title and page.title != site.title %}{{ page.title }} | {{ site.title }}{% else %}{{ site.title }}{% endif %}</title>
+    {% seo %}
+    {% feed_meta %}
     <link rel="icon" type="image/png" href="/assets/images/favicon.png">
     <link rel="stylesheet" href="/css/styles.css">
-    {%- comment -%}
-    The home title is the moving word (_includes/moving-word.svg, set inline
-    by index.md); assets/moving-word.js moves it. Only Home loads it.
-    {%- endcomment -%}
-    {%- if page.url == "/" %}
-    <script src="/assets/moving-word.js" defer></script>
-    {%- endif %}
 </head>
 <body>
     <header>
