@@ -2,6 +2,7 @@
 layout: default
 title: Definitions And Test Vectors
 date: 2026-12-12 12:06:00 +0000
+permalink: /posts/definitions_and_test_vectors/
 ---
 
 # Definitions And Test Vectors

@@ -1,25 +1,24 @@
 title: cassius66
 description: "cassius66's personal site; not necessarily with much personal on it."
 url: "https://cassius66.com"
-markdown: kramdown
-# A post answers at /posts/ and its slug, so every old post address keeps
-# working: 2025-12-12-fuzz.md at /posts/fuzz/. Since the pattern ends in a
-# slash, every page answers at its name and a slash, links.md at /links/.
-permalink: /posts/:title/
-# No theme: every page uses _layouts/default.html, so the default theme
-# GitHub Pages would add serves nothing.
+# Every page answers at its name and a slash: links.md at /links/. A post is a
+# page in posts/ that sets its own address, so its dated filename never shows.
+permalink: pretty
+# No theme, and no folder starting with an underscore: the one layout is in
+# layouts/, which Jekyll reads and never publishes.
 theme: null
-# Only a file with front matter becomes a page: without this, GitHub Pages also
-# builds posts/fuzz/test-vectors.md into a page whose relative links break.
+layouts_dir: layouts
+# Only a file with front matter becomes a page, so posts/fuzz/test-vectors.md
+# is served as the file it is.
 require_front_matter: true
-# A sitemap and robots.txt for search engines, a feed for readers, and the
-# head tags for search results and link previews.
+# A sitemap and robots.txt for search engines, and the head tags for search
+# results and link previews.
 plugins:
   - jekyll-sitemap
-  - jekyll-feed
   - jekyll-seo-tag
 
 # Kept in the repo, never served.
 exclude:
+  - layouts
   - README.md
   - LICENSE
