@@ -2,6 +2,7 @@
 layout: default
 title: Fuzz Publishing
 date: 2026-12-12 12:05:00 +0000
+permalink: /posts/fuzz_publishing/
 ---
 
 # Fuzz Publishing

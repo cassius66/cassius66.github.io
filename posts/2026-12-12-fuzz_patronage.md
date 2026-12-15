@@ -2,6 +2,7 @@
 layout: default
 title: Fuzz Patronage
 date: 2026-12-12 12:04:00 +0000
+permalink: /posts/fuzz_patronage/
 ---
 
 # Fuzz Patronage

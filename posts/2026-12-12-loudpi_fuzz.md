@@ -2,6 +2,7 @@
 layout: default
 title: A Python Library For Fuzz
 date: 2026-12-12 12:00:00 +0000
+permalink: /posts/loudpi_fuzz/
 ---
 
 # A Python Library For Fuzz
