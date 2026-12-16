@@ -17,6 +17,13 @@ plugins:
   - jekyll-sitemap
   - jekyll-seo-tag
 
+# Every page's link preview shows the home picture.
+defaults:
+  - scope:
+      path: ""
+    values:
+      image: /assets/capricho-3-preview.jpg
+
 # Kept in the repo, never served.
 exclude:
   - layouts
