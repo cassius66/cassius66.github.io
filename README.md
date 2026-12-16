@@ -1,9 +1,9 @@
 # cassius66.github.io
 
-The source of cassius66.com, built by GitHub Pages from `master`. Browser
-defaults and one colour, red `#ee0000`; no scripts, no fonts. The one layout is
-`layouts/default.html`; the moving word is `assets/moving-word.svg`;
-`posts/fuzz/` holds the Fuzz test vectors, served as files beside `/posts/fuzz/`.
+The source of cassius66.com, built by GitHub Pages from `master`. No scripts,
+no fonts. The one layout is `layouts/default.html`; the moving word is
+`assets/moving-word.svg`; `posts/fuzz/` holds the Fuzz test vectors, served as
+files beside `/posts/fuzz/`.
 
 ## Writing A Post
 

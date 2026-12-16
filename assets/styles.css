@@ -1,5 +1,12 @@
-/* cassius66.com: browser defaults, plus only what a phone needs to read. Its one
-   colour, in assets/moving-word.svg, is red #ee0000, the browser's own red. */
+/* cassius66.com: the browser's defaults, shifted a little and declared here, the
+   one authority for colour. assets/moving-word.svg repeats --black, --white and
+   --red, so change them together. Keep every value six-digit hex. */
+:root {
+  --black: #141414; --white: #f2f3f5; --red: #d42014;
+  --blue: #1a1ad6; --purple: #551a8b;
+  color-scheme: light; color: var(--black); background: var(--white);
+}
+a:link { color: var(--blue) } a:visited { color: var(--purple) } a:active { color: var(--red) }
 body { max-width: 40em; margin: 0 auto; padding: 1rem; font-family: system-ui, sans-serif; line-height: 1.5; overflow-wrap: break-word; }
 img { max-width: 200px; height: auto; border: 2px solid; }
 h1 img { max-width: none; border: 0; }
